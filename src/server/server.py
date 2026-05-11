@@ -15,6 +15,7 @@ from src.tools.github_tools.github_create_branch import register as reg_github_c
 from src.tools.github_tools.github_create_pull_request import register as reg_github_create_pr
 from src.tools.github_tools.github_commit_and_push import register as reg_github_commit_push
 from src.tools.github_tools.github_merge_pr import register as reg_github_merge_pr
+from src.tools.github_tools.github_list_issues import register as reg_github_list_issues
 from src.prompts.dev_workflow import register as reg_workflow_prompts
 from src.resources.resources import register as reg_resources
 
@@ -37,6 +38,7 @@ def register_tools(mcp: FastMCP) -> None:
     reg_github_create_pr(mcp)
     reg_github_commit_push(mcp)
     reg_github_merge_pr(mcp)
+    reg_github_list_issues(mcp)
     
 def register_resources(mcp: FastMCP) -> None:
     """
